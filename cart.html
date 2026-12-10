@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart | Nexa Tech</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <nav class="navbar">
+        <a class="logo" href="index.html">Nexa<span>Tech</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">My Cart</a></li>
+            <li><a href="profile.html">My Profile</a></li>
+        </ul>
+        <div class="nav-account">
+            <a class="sign-in-link" href="signin.html">Sign In</a>
+            <a class="button button-small" href="signup.html">Sign Up</a>
+        </div>
+    </nav>
+</header>
+<main class="page-main">
+    <section class="page-heading">
+        <p class="eyebrow">YOUR SHOPPING</p>
+        <h1>My Cart</h1>
+        <p>Review the items you selected.</p>
+    </section>
+    <section class="cart-layout">
+        <div class="cart-items">
+            <article class="cart-item">
+                <img src="./images/laptop.avif" alt="Laptop">
+                <div class="cart-item-info"><h3>Everyday Laptop</h3><p class="muted">Computers</p><p class="price">$850.00</p></div>
+                <div class="quantity"><label for="laptop-quantity">Qty</label><input id="laptop-quantity" type="number" value="1" min="1"></div>
+            </article>
+            <article class="cart-item">
+                <img src="./images/wireless headphone.avif" alt="Headphones">
+                <div class="cart-item-info"><h3>Wireless Headphones</h3><p class="muted">Accessories</p><p class="price">$120.00</p></div>
+                <div class="quantity"><label for="headphone-quantity">Qty</label><input id="headphone-quantity" type="number" value="1" min="1"></div>
+            </article>
+            <a class="text-link" href="products.html">← Continue Shopping</a>
+        </div>
+        <aside class="summary-card">
+            <h2>Order Summary</h2>
+            <div class="summary-line"><span>Subtotal</span><span>$970.00</span></div>
+            <div class="summary-line"><span>Shipping</span><span>$10.00</span></div>
+            <div class="summary-line total-line"><strong>Total</strong><strong>$980.00</strong></div>
+            <a class="button full-button" href="signin.html">Proceed to Checkout</a>
+            <p class="muted small-note">This is a sample cart for the website project.</p>
+        </aside>
+    </section>
+</main>
+<footer class="site-footer">
+    <div class="footer-content">
+        <div>
+            <a class="logo footer-logo" href="index.html">Nexa<span>Tech</span></a>
+            <p>Your destination for modern electronics and everyday technology.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">My Cart</a></li>
+                <li><a href="profile.html">My Profile</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Contact Us</h3>
+            <p>Email: info@nexatech.com</p>
+            <p>Phone: +20 100 000 0000</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2026 Nexa Tech. All Rights Reserved.</p>
+    </div>
+</footer>
+</body>
+</html>

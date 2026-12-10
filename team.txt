@@ -1,0 +1,30 @@
+TEAM MEMBERS:
+    NAME: Yassin Mohamed Mohamed Abdelaziz ElMetwaly -  ياسين محمد محمد عبدالعزيز المتولي   
+    ID: 512497285
+    /*index page and its css*/
+    
+    
+    NAME: Jana Mohamed Tawfik Abdelsadeq - جنى محمد توفيق عبدالصادق   
+    ID: 512400315
+    /*products page and its css*/
+    
+    
+    NAME: Zeyad Mohamed Fadel - زياد محمد فاضل   
+    ID: 512497545
+    /*cart page and its css*/
+    
+    
+    NAME: Habiba Farag Mohamed Salah - حبيبة فرج محمد صلاح  
+    ID: 512400315
+    /*profile page and its css*/
+    
+    
+    NAME: Weaam Ashraf Bakr Ahmed - وئام أشرف بكر أحمد   
+    ID: 512497262
+    /*signin page and its css*/
+    
+    
+    NAME: Nehal Wael Hashem Ahmed - نهال وائل هاشم أحمد
+    ID: 512401285
+    /*signup page and its css*/
+    
